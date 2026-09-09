@@ -4,23 +4,23 @@ NLP Researcher | MSc Information Technology, Metropolia University of Applied Sc
 ---
 
 ## 🌱 Current Focus
-Applying for PhD positions in **NLP/AI**, with a research focus on **multilingual NLP, clinical/medical NLP, LLM evaluation, and trustworthy AI** — specifically hallucination detection, grounding, and reliability of LLM-generated text in high-stakes domains.
+Applying for PhD positions in **NLP/AI**, with a research focus on **multilingual NLP, clinical/medical NLP, LLM evaluation, and trustworthy AI** — specifically hallucination detection, grounding[...]
 
 ---
 
 ## 🔬 Active Research
 
 ### 🩺 SHROOM-Visions 2026 (UncertaiNLP @ EMNLP 2026 shared task)
-Solo, independent submission — zero-shot LLM-as-judge hallucination span detection for vision-language model outputs. Ranked **13/28 teams** (Cor+Lbl) among international participants. System uses Claude Haiku 4.5 as primary judge with Claude Sonnet 5 for second-opinion verification on ambiguous error categories, plus rule-based post-processing.
-📄 System description paper submitted to OpenReview; arXiv preprint in progress.
+Solo, independent submission — zero-shot LLM-as-judge hallucination span detection for vision-language model outputs. Ranked **13/28 teams** (Cor+Lbl) among international participants. System us[...]
+📄 System description paper accepted to the UncertaiNLP workshop (EMNLP 2026).
 🔗 [shroom-visions-hallucination-detection](https://github.com/IrumShehryar/shroom-visions-hallucination-detection)
 
 ### 🧠 Medical Grounding Verification (proof-of-concept, in progress)
-Extending the SHROOM-Visions hallucination-detection methodology to medical/clinical text, built specifically for PhD research-plan development. Combines direct source-fidelity checking with **retrieval-augmented grounding** (sentence-transformer embeddings + FAISS) against trusted medical references (MedlinePlus), verifying LLM-generated clinical summaries for invented claims, mischaracterizations, and unsupported medical assertions.
+Extending the SHROOM-Visions hallucination-detection methodology to medical/clinical text, built specifically for PhD research-plan development. Combines direct source-fidelity checking with **ret[...]
 🔗 [Medical-grounding-verification](https://github.com/IrumShehryar/Medical-grounding-verification)
 
 ### 🇫🇮 Finnish News Topic Classification
-Fine-tuned **FinBERT** (TurkuNLP/bert-base-finnish-cased-v1) on labeled Finnish news data, benchmarked against a TF-IDF + Logistic Regression baseline. FinBERT achieved **0.787 macro F1** vs. **0.745** baseline. Includes class-imbalance and data-scarcity error analysis.
+Fine-tuned **FinBERT** (TurkuNLP/bert-base-finnish-cased-v1) on labeled Finnish news data, benchmarked against a TF-IDF + Logistic Regression baseline. FinBERT achieved **0.787 macro F1** vs. **0.[...]
 🔗 [finnish-news-topic-classification](https://github.com/IrumShehryar/finnish-news-topic-classification)
 
 ---
