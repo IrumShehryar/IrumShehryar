@@ -4,23 +4,23 @@ NLP Researcher | MSc Information Technology, Metropolia University of Applied Sc
 ---
 
 ## 🌱 Current Focus
-Applying for PhD positions in **NLP/AI**, with a research focus on **multilingual NLP, clinical/medical NLP, LLM evaluation, and trustworthy AI** — specifically hallucination detection, grounding[...]
+Applying for PhD positions in **NLP/AI**, with a research focus on **multilingual NLP, clinical/medical NLP, LLM evaluation, and trustworthy AI** 
 
 ---
 
 ## 🔬 Active Research
 
 ### 🩺 SHROOM-Visions 2026 (UncertaiNLP @ EMNLP 2026 shared task)
-Solo, independent submission — zero-shot LLM-as-judge hallucination span detection for vision-language model outputs. Ranked **13/28 teams** (Cor+Lbl) among international participants. System us[...]
+Solo, independent submission — zero-shot LLM-as-judge hallucination span detection for vision-language model outputs. Ranked **13/28 teams** (Cor+Lbl) among international participants.
 📄 System description paper published in the UncertaiNLP 2026 workshop proceedings (EMNLP 2026) — [ACL Anthology](https://aclanthology.org/2026.uncertainlp-main.49/).
 🔗 [shroom-visions-hallucination-detection](https://github.com/IrumShehryar/shroom-visions-hallucination-detection)
 
 ### 🧠 Medical Grounding Verification (proof-of-concept, in progress)
-Extending the SHROOM-Visions hallucination-detection methodology to medical/clinical text, built specifically for PhD research-plan development. Combines direct source-fidelity checking with **ret[...]
+Extending the SHROOM-Visions hallucination-detection methodology to medical/clinical text, built specifically for PhD research-plan development. 
 🔗 [Medical-grounding-verification](https://github.com/IrumShehryar/Medical-grounding-verification)
 
 ### 🇫🇮 Finnish News Topic Classification
-Fine-tuned **FinBERT** (TurkuNLP/bert-base-finnish-cased-v1) on labeled Finnish news data, benchmarked against a TF-IDF + Logistic Regression baseline. FinBERT achieved **0.787 macro F1** vs. **0.[...]
+Fine-tuned **FinBERT** (TurkuNLP/bert-base-finnish-cased-v1) on labeled Finnish news data, benchmarked against a TF-IDF + Logistic Regression baseline. FinBERT achieved **0.787 macro F1** vs. **0.745 for the baseline**
 🔗 [finnish-news-topic-classification](https://github.com/IrumShehryar/finnish-news-topic-classification)
 
 ---
