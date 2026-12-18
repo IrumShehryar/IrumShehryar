@@ -12,7 +12,7 @@ Applying for PhD positions in **NLP/AI**, with a research focus on **multilingua
 
 ### 🩺 SHROOM-Visions 2026 (UncertaiNLP @ EMNLP 2026 shared task)
 Solo, independent submission — zero-shot LLM-as-judge hallucination span detection for vision-language model outputs. Ranked **13/28 teams** (Cor+Lbl) among international participants. System us[...]
-📄 System description paper accepted to the UncertaiNLP workshop (EMNLP 2026).
+📄 System description paper published in the UncertaiNLP 2026 workshop proceedings (EMNLP 2026) — [ACL Anthology](https://aclanthology.org/2026.uncertainlp-main.49/).
 🔗 [shroom-visions-hallucination-detection](https://github.com/IrumShehryar/shroom-visions-hallucination-detection)
 
 ### 🧠 Medical Grounding Verification (proof-of-concept, in progress)
